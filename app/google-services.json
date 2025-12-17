@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "960313585836",
+    "project_id": "smartshop-486e3",
+    "storage_bucket": "smartshop-486e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960313585836:android:83872d3718588bdf016f09",
+        "android_client_info": {
+          "package_name": "com.KassibaNJAH.smartshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAO3aoNoyk5hR4uM_WuQggbtB56Bj4HTik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
